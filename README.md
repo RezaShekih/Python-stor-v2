@@ -8,7 +8,7 @@ readme = """# 🧾 Small Shop Cash Register – Version 2
 
 ---
 
-## 📖 About The Project | درباره پروژه
+##  About The Project | درباره پروژه
 
 This project is an improved version of a simple cash register system. It allows users to add products, calculate purchase totals, apply discounts and tax, and generate a final invoice.
 
@@ -16,7 +16,7 @@ This project is an improved version of a simple cash register system. It allows 
 
 ---
 
-## ✨ Key Features | امکانات اصلی
+##  Key Features | امکانات اصلی
 
 - Add products to the shopping list | افزودن کالا به لیست خرید
 - Automatic item code generation | تولید خودکار کد کالا
@@ -29,7 +29,7 @@ This project is an improved version of a simple cash register system. It allows 
 
 ---
 
-## 💸 Discount System | سیستم تخفیف
+##  Discount System | سیستم تخفیف
 
 | **Subtotal (Toman)** | **Discount** |
 |---|---:|
@@ -73,7 +73,7 @@ This project is an improved version of a simple cash register system. It allows 
 
 ---
 
-## 🛠️ Built With | فناوری‌های استفاده‌شده
+##  Built With | فناوری‌های استفاده‌شده
 
 | **Technology** | **Usage** |
 |---|---|
@@ -83,7 +83,7 @@ This project is an improved version of a simple cash register system. It allows 
 
 ---
 
-## 🚀 Getting Started | نحوه اجرا
+##  Getting Started | نحوه اجرا
 
 **Requirements:** Python 3.10 or newer
 
@@ -97,7 +97,7 @@ python store_v2.py
 
 ---
 
-## 🎯 Learning Objectives | اهداف آموزشی
+##  Learning Objectives | اهداف آموزشی
 
 - Variables and Data Types | متغیرها و انواع داده
 - Functions | توابع
@@ -126,6 +126,4 @@ Only this README file was created with the assistance of AI tools. The Python co
 
 **Thank you for visiting this project!** ⭐
 """
-out = Path("/mnt/data/README.md")
-out.write_text(readme, encoding="utf-8")
-print(f"Created {out} ({out.stat().st_size} bytes)")
+
